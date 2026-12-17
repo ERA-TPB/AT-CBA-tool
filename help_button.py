@@ -27,9 +27,9 @@ def dialog_text_button(
         icon = icon,
         key = '_dialogues_'+text_folder+'_'+text_file_name
         ):
-        text_path = Path(text_folder)/(text_file_name+file_extension)
+        text_path = Path(__file__).resolve().parent / text_folder / (text_file_name+file_extension)
         try:
-            with open(text_path) as p:
+            with open(text_path, encoding='utf-8') as p:
                 text = p.read()
 
         except KeyError:

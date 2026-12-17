@@ -17,7 +17,8 @@ def reset_app(new_state):
         st.rerun()
 
 def new():
-    with open('index\latest_index_date.txt') as file:
+    index_date_path = Path(__file__).resolve().parent.parent / 'index' / 'latest_index_date.txt'
+    with open(index_date_path, encoding='utf-8') as file:
         last_date = file.read()
         last_date = datetime.fromisoformat(last_date)
     with st.form('new_form'):

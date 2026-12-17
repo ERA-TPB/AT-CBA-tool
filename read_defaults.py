@@ -7,8 +7,9 @@ import time
 
 from indexed_inputs import indexed_inputs
 
-defaults_path = Path('defaults')
-indexes_path = Path('index')
+root_path = Path(__file__).resolve().parent
+defaults_path = root_path / 'defaults'
+indexes_path = root_path / 'index'
 
 def index_defaults(
         prices_date:datetime.datetime,
@@ -23,7 +24,7 @@ def index_defaults(
     files = indexes_path.glob('*.csv')
     for file in files:
         df = pd.read_csv(file,index_col=0,parse_dates=True,date_format='%d/%m/%Y')
-        name = str(file)[len(str(indexes_path))+1:-4]
+        name = file.stem
         indexes[name] = df
 
     for input in indexed_inputs:

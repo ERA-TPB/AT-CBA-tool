@@ -35,7 +35,7 @@ if 'app_state' not in st.session_state:
 
 
 if 'interface_text' not in st.session_state:
-    text_path = Path('text')
+    text_path = Path(__file__).resolve().parent / 'text'
     st.session_state['interface_text'] = {
         file.stem: file.read_text(encoding="utf-8")
         for file in text_path.glob("*.txt")
@@ -125,7 +125,6 @@ if st.session_state['app_state'] == 'main':
             results_containers['Car externalities'] = st.container()
 
     with tabs['Results']:
-        text_path = Path('text')
         st.markdown(interface_text['results'])
         
         with st.expander('**Inputs**'):
