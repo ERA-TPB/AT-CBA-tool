@@ -1,6 +1,6 @@
 Welcome to the Active Travel Economic Appraisal Tool developed by the Department of Transport and Main Roads, Queensland. This tool can assist with conducting rapid cost-benefit analysis consistent with the Australian Transport Assessment and Planning (ATAP) Guidelines [M4 Active Travel](https://www.atap.gov.au/mode-specific-guidance/active-travel/index).
 
-This tool has recently been updated. You can access the previous version [here](at-cba-tool-fvkwxte3mmpja2pebglzh6)
+This tool has recently been updated. You can access the previous version [here](https://at-cba-tool-old.streamlit.app/)
 
 'Help' buttons are provided throughout the tool. These provide additional information on what inputs are required and how the tool uses them. Please contact ATCBA@tmr.qld.gov.au with any questions or if further assistance is required.
 
