@@ -1,0 +1,1 @@
+This tab takes in data used to calculate the per-trip safety benefits associated with the project being assessed. Specifically, it takes in values for the base crash cost for each mode and the relative risk of each mode on different surfaces and combines these with demand and infrastructure details.

@@ -1,0 +1,17 @@
+This tool adopts a simple, stylised description of an active transport project: a change in infrastructure type over the link connecting two points.
+
+The basic description of a project is a change in the distance users must travel on four different infrastructure archetypes:
+- **On-road**: Standard roads where bicycles and e-scooters share space with motor vehicles
+- **Bike lane**: Painted bicycle lane on a road with minimal physical separation from motor vehicles
+- **Shared path**: Off-road path where bicycles and e-scooters share space with pedestrians
+- **Separated cycleway**: Off-road path with separate dedicated space for bicycles and e-scooters
+
+The tool applies different characteristics of travel on each different surface. For example, cycling on a separated cycleway is faster and safer than on-road.
+
+For a project that provides upgrades along an existing alignment, the total length of base case and project case infrastructure should be equal. For example, a project to paint a 1.5km long bicycle lane along standard road would be input as:
+- Base case: On-road 1.5km
+- Project case: Bike lane 1.5km
+
+For a project which creates a new route for active transport users, the total infrastructure length in the base case and project case would be different. For example, a project to build a shared footpath directly across a 1km by 1km park, currently bounded by a road would be input as:
+- Base case: On-road 2km
+- Project case: Shared footpath 1.4km (the distance across the park)

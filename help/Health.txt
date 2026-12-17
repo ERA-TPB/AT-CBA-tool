@@ -1,0 +1,9 @@
+**Average trip length**: The default values have been derived from ATAP and should be reviewed to determine appropriateness for the project under review.
+
+**Health system costs avoided per km**: The reduction in healthcare system costs that result from individuals engaging in physical activity, such as walking or cycling. The default values have been derived from the ATAP guidelines.
+
+**Morbidity and mortality costs avoided per km**: Morbidity and mortality costs refer to the value individuals place on the ill-health and early death caused by inactivity. The default values have been derived from the ATAP guidelines.
+
+**Private health benefit treatment**: By default (and consistent with ATAP M4) morbidity and mortality costs are treated as a perceived cost (i.e. one which individuals are aware of and take into account when making decisions), similar to travel time and safety costs. Users can instead elect for morbidity and mortality costs to be treated as unperceived (as with externalities and health system costs), which is equivalent to the assumption that people's choices are not impacted by health consequences.
+- In a cost-benefit analysis, changes in **perceived** costs for new users are calculated by reference to the change in perceived costs for existing users, applying the *rule-of-a-half*. In the case of morbidity and mortality costs, there is unlikely to be any change for existing users (who would have walked or cycled in the base case), so no benefits are calculated for new users either. These benefits are captured within the calculated travel time and safety benefits of the project.
+- When the **unperceived** option is selected, the tool calculates a separate per-km benefit for morbidity and mortality improvements. This option is equivalent to the assumption that people's choices are not at all impacted by the health consequences.

@@ -1,0 +1,1 @@
+This tab takes in a per km value for decongestion and environmental benefits: the benefits accruing from users making trips by active modes that would otherwise have been made by private vehicle. Similar to health benefits, the benefits associated with car externalities apply only to new trips or trips that have been diverted from cars as a result of the new infrastructure.

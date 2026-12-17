@@ -1,0 +1,5 @@
+,Opening year demand,Demand growth,Demand uplift,Generalised cost elasticty of demand,Transport trip proportion,Base crash costs,Average trip length,Health system costs,Morbidity and mortality costs,Base crash costs
+Bicycle,10000,3,10,1,70,1.31,4.8,0.72,1.48,1.31
+e-Bike,1000,4,10,1,70,1.31,4.8,0.72,1.48,1.31
+e-Scooter,1200,5,10,1,70,1.31,4.8,0,0,1.31
+Pedestrian,5000,3,10,1,70,1.99,1.1,1.44,2.95,1.99

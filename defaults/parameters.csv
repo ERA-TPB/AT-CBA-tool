@@ -1,0 +1,11 @@
+, 
+Cost input method,Simple
+Base case demand input method,Simple
+Project case demand input method,Elasticity
+Annual operating cost increase,1
+Demand ramp-up period,3
+Value of travel time,19.07
+Treat morbidity and mortality costs as,Perceived
+Decongestion benefits,0.6
+Environmental benefits,0.04
+Discount rate,7

@@ -1,0 +1,1 @@
+This tab takes in demand information (number of users) associated with the base and project case. Users have the option of inputting the project case demand based on uplift %, elasticity or by year. This data is used to calculate induced demand and to derive the outputs associated with other tabs.

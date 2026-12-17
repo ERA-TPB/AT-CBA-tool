@@ -1,0 +1,3 @@
+While using the Active Travel Economic Approval Tool you can return to this tab at any time and use the buttons below to create a new project, load an existing project created with this tool, or save the project currently in progress.
+
+The other tabs should be completed in order, beginning with Project details. On each tab, ensure you complete all fields within the box/es labelled 'Inputs'. The values in the 'Outputs' boxes will generate automatically based on the inputs.

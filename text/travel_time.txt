@@ -1,0 +1,1 @@
+This tab gathers data relating to travel time: the value of travel time, and the proportion of transport trips and average travel speed for different modes. These parameters are used to calculate travel time benefits (i.e. the monetary value of time saved) associated with the project.

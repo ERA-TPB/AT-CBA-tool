@@ -1,0 +1,1 @@
+This tab enables users to conduct sensitivity tests on the results of the appraisal. Specifically, users can test how the results would change if key inputs such as the discount rate, capital cost, base demand and trip distance were higher or lower. The default parameters are commonly-used assumptions, but can be fully customised by the user.

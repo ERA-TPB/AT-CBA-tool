@@ -1,0 +1,9 @@
+Project name: This free text field is provided for the user to identify the project and will be used if a PDF report is generated.
+
+Construction year: This is the year that construction commences for the project. It will also be used as the base year for discounting.
+
+Construction period (years): This is the number of years between the start of construction and the opening of the project. Set to zero if the project opens the same year construction commences.
+
+Base date for prices: This is the base date for prices in the analysis. Input costs should be deflated to this date. It can only be set to dates for which the relevant ABS price indexes exist.
+
+Assessment period: The default value of 30 years is typically used for public infrastructure projects in Australia, but should be reviewed to determine its appropriateness for the project being assessed.

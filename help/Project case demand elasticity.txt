@@ -1,0 +1,5 @@
+**Generalised cost elasticity of demand**: Elasticity describes the responsiveness of one variable to a change in another. In this case, how much traffic on the infrastructure increases when travel time and safety costs of a trip decrease.
+
+When the elasticity option is selected for project case demand, the tool calculates the percentage decrease in travel time and safety costs for each mode, then multiplies this by the input generalised cost elasticity of demand to get the percentage increase in traffic.  The default values are set to 1 (the middle of the range recommended by ATAP M4), which means a 1% decrease in travel time and safety costs leads to a 1% increase in traffic on the infrastructure.
+
+**Surrounding infrastructure**: To calculate the decrease in travel time and safety costs for a whole trip, the tool collects information on the infrastructure near the project. The default values are provided as an example only and should be updated to reflect the active transport infrastructure that supports the rest of a trip made using the project's infrastructure.

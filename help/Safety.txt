@@ -1,0 +1,3 @@
+**Base crash cost per km**: The average cost of crashes per kilometre travelled by each mode under existing conditions. Default values have been derived from the ATAP guidelines and reflect the average rate and severity of crashes.
+
+**Relative risk**: The relative risk of a crash or injury for different modes on different infrastructure types. The default values use on-road as the baseline for comparison to other infrastructure and are derived from the ATAP guidelines.

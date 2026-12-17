@@ -1,0 +1,5 @@
+This tab takes in a discount rate and applies it to the data entered throughout the preceding tabs to calculate the discounted costs and benefits of the project as well as the benefit cost ratio (BCR) and net present value.
+
+The headline results outputs two BCRs: Benefit Cost Ratio (1) and Benefit Cost Ratio (2). As per the recommendations of ATAP, BCR 1 (conventional BCR) includes operational costs as costs in the denominator of the BCR formula. BCR 2 (broader BCR) treats operational costs as negative benefits in the numerator of the BCR formula.
+
+You can also use the 'Generate report' button at any time to create a PDF report containing the outputs from this tool.
